@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {
   GOOGLE_ADS_CALL_SEND_TO,
   GOOGLE_ADS_CONTACT_SEND_TO,
+  GOOGLE_ADS_WHATSAPP_SEND_TO,
   trackPhoneClick,
   handlePhoneCallClick,
   trackWhatsAppClick,
@@ -81,12 +82,15 @@ test('Google Ads call conversion fires exact AW-18544594401/Zg7tCM6j1r0dEOGb4IpF
   assert.equal(conversionEvents[0][2].value, 1.0);
   assert.equal(conversionEvents[0][2].currency, 'EGP');
 
-  for (const [, , payload] of conversionEvents.slice(1)) {
-    assert.equal(payload.send_to, GOOGLE_ADS_CONTACT_SEND_TO);
-    assert.equal(payload.send_to, 'AW-18544594401/Mq04CNmS1LgdEOGb4IpF');
-    assert.equal(payload.value, 1.0);
-    assert.equal(payload.currency, 'EGP');
-  }
+  assert.equal(conversionEvents[1][2].send_to, GOOGLE_ADS_WHATSAPP_SEND_TO);
+  assert.equal(conversionEvents[1][2].send_to, 'AW-18544594401/yos7CLem-sEdEOGb4IpF');
+  assert.equal(conversionEvents[1][2].value, 1.0);
+  assert.equal(conversionEvents[1][2].currency, 'EGP');
+
+  assert.equal(conversionEvents[2][2].send_to, GOOGLE_ADS_CONTACT_SEND_TO);
+  assert.equal(conversionEvents[2][2].send_to, 'AW-18544594401/Mq04CNmS1LgdEOGb4IpF');
+  assert.equal(conversionEvents[2][2].value, 1.0);
+  assert.equal(conversionEvents[2][2].currency, 'EGP');
 });
 
 test('deduplicates rapid repeated phone clicks within 800ms window', () => {

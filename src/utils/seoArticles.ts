@@ -6,7 +6,7 @@ export const WHATSAPP_INTL = '201233391255';
 export const ADS_ID = 'AW-18544594401';
 export const GA4_ID = 'G-2TFJ7D161W';
 export const ADS_CALL_CONVERSION_SEND_TO = 'AW-18544594401/Zg7tCM6j1r0dEOGb4IpF';
-export const ADS_CONVERSION_SEND_TO = 'AW-18544594401/Mq04CNmS1LgdEOGb4IpF';
+export const ADS_CONVERSION_SEND_TO = 'AW-18544594401/yos7CLem-sEdEOGb4IpF';
 
 export interface RegistryValidationResult {
   valid: boolean;

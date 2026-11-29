@@ -2,11 +2,13 @@
  * Google Analytics 4 & Google Ads Conversion Tracking Utility
  * Google Ads Call Conversion ID: AW-18544594401/Zg7tCM6j1r0dEOGb4IpF
  * Google Ads Contact Conversion ID: AW-18544594401/Mq04CNmS1LgdEOGb4IpF
+ * Google Ads WhatsApp Click Conversion ID: AW-18544594401/yos7CLem-sEdEOGb4IpF
  * GA4 Measurement ID: G-2TFJ7D161W
  */
 
 export const GOOGLE_ADS_CALL_SEND_TO = 'AW-18544594401/Zg7tCM6j1r0dEOGb4IpF';
 export const GOOGLE_ADS_CONTACT_SEND_TO = 'AW-18544594401/Mq04CNmS1LgdEOGb4IpF';
+export const GOOGLE_ADS_WHATSAPP_SEND_TO = 'AW-18544594401/yos7CLem-sEdEOGb4IpF';
 
 export interface ConversionRecord {
   id: string;
@@ -282,7 +284,7 @@ export function trackWhatsAppClick(url: string, linkText?: string) {
       });
 
       window.gtag('event', 'conversion', {
-        send_to: GOOGLE_ADS_CONTACT_SEND_TO,
+        send_to: GOOGLE_ADS_WHATSAPP_SEND_TO,
         value: 1.0,
         currency: 'EGP',
         event_category: 'lead',
