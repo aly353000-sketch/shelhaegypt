@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://shelhaegypt.com/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://shelhaegypt.com/articles/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -139,6 +139,86 @@
     <image:image>
       <image:loc>https://shelhaegypt.com/assets/images/royal_movers_workers_loading.webp</image:loc>
       <image:title>دليل شحن ونقل أثاث الشاليهات والفلل إلى الساحل الشمالي والعلمين والجونة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/corporate-office-clinic-relocation-cairo/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/optimized/corporate_moving_real.webp</image:loc>
+      <image:title>دليل نقل أثاث الشركات والمكاتب الإدارية والعيادات بالقاهرة بدون تعطيل العمل</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/moving-boxes-packing-supplies-egypt/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_movers_tape_packing.webp</image:loc>
+      <image:title>دليل اختيار وشراء كراتين نقل العفش 5 طبقات وخامات التغليف بالقاهرة والجيزة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/moving-piano-chandeliers-antiques-safely/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_delicate_packing.webp</image:loc>
+      <image:title>نقل البيانو والنجف الكريستال والتحف النادرة: كيف نحمي القطع التي لا تُقدّر بثمن؟</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/inter-governorate-furniture-shipping-egypt/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/optimized/padded_truck_bed.webp</image:loc>
+      <image:title>نقل عفش للمحافظات بسيارات مغلقة ومبطنة: شحن مباشر من الباب للباب في جميع أنحاء مصر</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-moving-mohandessin-dokki-haram/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/optimized/hydraulic_winch_building.webp</image:loc>
+      <image:title>شركة نقل عفش في المهندسين والدقي والعجوزة والهرم وحدائق الأهرام بالونش الهيدروليكي</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-moving-mokattam-katameya/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_movers_crew_arrival.webp</image:loc>
+      <image:title>دليل نقل عفش المقطم والهضبة الوسطى والقطامية وأب تاون كايرو بأعلى أمان</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/bridal-furniture-moving-packing-egypt/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_movers_sofa_wrap.webp</image:loc>
+      <image:title>نقل عفش العروسة وتغليف جهاز الزواج: كيف يصل بيتك الجديد بأمان بدون خدش واحد؟</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/winter-rain-furniture-moving-protection/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/optimized/before_after_wrap.webp</image:loc>
+      <image:title>نقل العفش في الشتاء والمطر بسيارات مغلقة: كيف تحمي خشبك ومراتبك من الرطوبة؟</image:title>
     </image:image>
   </url>
 </urlset>
