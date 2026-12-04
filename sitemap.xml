@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://shelhaegypt.com/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://shelhaegypt.com/articles/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -219,6 +219,86 @@
     <image:image>
       <image:loc>https://shelhaegypt.com/assets/optimized/before_after_wrap.webp</image:loc>
       <image:title>نقل العفش في الشتاء والمطر بسيارات مغلقة: كيف تحمي خشبك ومراتبك من الرطوبة؟</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-moving-obour-badr-10th-ramadan/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_movers_crew_arrival.webp</image:loc>
+      <image:title>دليل نقل عفش العبور وهليوبوليس الجديدة وبدر والعاشر من رمضان بأمان تام</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/how-to-choose-trusted-moving-company-egypt/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_movers_workers_loading.webp</image:loc>
+      <image:title>كيف تختار أفضل شركة نقل عفش مضمونة في مصر؟ 7 علامات تحميك من الغش والتلف</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/smart-tv-home-appliances-moving-guide/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_ac_technician.webp</image:loc>
+      <image:title>نقل الأجهزة الكهربائية والشاشات الكبيرة والثلاجات: كيف تحمي أغلى أجهزة بيتك؟</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/villa-duplex-furniture-moving-plan-egypt/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_winch_villa.webp</image:loc>
+      <image:title>خطة نقل عفش الفلل والدوبلكس والقصور الكبيرة في يوم واحد بدون فوضى أو إرهاق</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-moving-shoubra-ain-shams-helmeya/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/optimized/hydraulic_winch_building.webp</image:loc>
+      <image:title>شركة نقل عفش في شبرا وعين شمس وحلمية الزيتون وجسر السويس بالونش الهيدروليكي</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/ikea-modern-furniture-disassembly-assembly/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_movers_carpenter_vip.webp</image:loc>
+      <image:title>فك وتركيب أثاث ايكيا والدريسنج روم والمودرن: كيف تحافظ عليه متماسكاً بعد النقل؟</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-moving-hadayek-october-zayed-new/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_movers_crew_arrival.webp</image:loc>
+      <image:title>نقل عفش حدائق أكتوبر والشيخ زايد الجديدة: دليل كمبوندات طريق الواحات والضبعة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-storage-safety-packing-guide-egypt/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_movers_sofa_wrap.webp</image:loc>
+      <image:title>تجهيز وتغليف الأثاث للتخزين طويل المدى: كيف تحفظه من الرطوبة والتلف شهوراً؟</image:title>
     </image:image>
   </url>
 </urlset>
