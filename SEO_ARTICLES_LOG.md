@@ -2,7 +2,7 @@
 
 > **قاعدة منع التكرار (Anti-Cannibalization):** ممنوع نشر مقالتين بنفس الرابط (`slug`) أو نفس الكلمة المفتاحية الرئيسية. يتم فحص هذا السجل تلقائياً في كل عملية بناء عبر `validateArticleRegistry`.
 
-## 1. المقالات المنشورة حالياً (20 مقالات)
+## 1. المقالات المنشورة حالياً (28 مقالات)
 
 | الكود | الدفعة | الرابط (Slug) | الكلمة المفتاحية الرئيسية | تاريخ النشر | الرابط المباشر |
 |---|---|---|---|---|---|
@@ -26,15 +26,23 @@
 | art-018 | الدفعة 3 | `furniture-moving-mokattam-katameya` | نقل عفش المقطم والهضبة الوسطى والقطامية | 2026-11-30 | https://shelhaegypt.com/articles/furniture-moving-mokattam-katameya/ |
 | art-019 | الدفعة 3 | `bridal-furniture-moving-packing-egypt` | نقل عفش العروسة وتغليف جهاز الزواج | 2026-11-30 | https://shelhaegypt.com/articles/bridal-furniture-moving-packing-egypt/ |
 | art-020 | الدفعة 3 | `winter-rain-furniture-moving-protection` | نقل العفش في الشتاء والمطر بسيارات مغلقة | 2026-11-30 | https://shelhaegypt.com/articles/winter-rain-furniture-moving-protection/ |
+| art-021 | الدفعة 4 | `furniture-moving-obour-badr-10th-ramadan` | نقل عفش العبور وبدر والعاشر من رمضان | 2026-12-04 | https://shelhaegypt.com/articles/furniture-moving-obour-badr-10th-ramadan/ |
+| art-022 | الدفعة 4 | `how-to-choose-trusted-moving-company-egypt` | كيف تختار أفضل شركة نقل عفش مضمونة في مصر | 2026-12-04 | https://shelhaegypt.com/articles/how-to-choose-trusted-moving-company-egypt/ |
+| art-023 | الدفعة 4 | `smart-tv-home-appliances-moving-guide` | نقل الأجهزة الكهربائية والشاشات الكبيرة والثلاجات | 2026-12-04 | https://shelhaegypt.com/articles/smart-tv-home-appliances-moving-guide/ |
+| art-024 | الدفعة 4 | `villa-duplex-furniture-moving-plan-egypt` | خطة نقل عفش الفلل والدوبلكس الكبيرة في يوم واحد | 2026-12-04 | https://shelhaegypt.com/articles/villa-duplex-furniture-moving-plan-egypt/ |
+| art-025 | الدفعة 4 | `furniture-moving-shoubra-ain-shams-helmeya` | نقل عفش شبرا وعين شمس وحلمية الزيتون | 2026-12-04 | https://shelhaegypt.com/articles/furniture-moving-shoubra-ain-shams-helmeya/ |
+| art-026 | الدفعة 4 | `ikea-modern-furniture-disassembly-assembly` | فك وتركيب أثاث ايكيا والمودرن والدريسنج روم | 2026-12-04 | https://shelhaegypt.com/articles/ikea-modern-furniture-disassembly-assembly/ |
+| art-027 | الدفعة 4 | `furniture-moving-hadayek-october-zayed-new` | نقل عفش حدائق أكتوبر وزايد الجديدة وسفنكس | 2026-12-04 | https://shelhaegypt.com/articles/furniture-moving-hadayek-october-zayed-new/ |
+| art-028 | الدفعة 4 | `furniture-storage-safety-packing-guide-egypt` | تجهيز وتغليف الأثاث للتخزين طويل المدى | 2026-12-04 | https://shelhaegypt.com/articles/furniture-storage-safety-packing-guide-egypt/ |
 
 ## 2. خطة المقالات القادمة (غير مكررة — الدفعات القادمة)
 
 | # | الرابط المقترح | الكلمة المفتاحية المستهدفة | الموضوع | الأولوية |
 |---|---|---|---|---|
-| 1 | `furniture-moving-obour-badr-10th-ramadan` | نقل عفش العبور وبدر والعاشر من رمضان | دليل نقل وتغليف الأثاث في مدينة العبور وهليوبوليس الجديدة وبدر والعاشر من رمضان بسيارات مغلقة وأوناش | متوسطة |
-| 2 | `how-to-choose-trusted-moving-company-egypt` | كيف تختار أفضل شركة نقل عفش مضمونة في مصر | 7 علامات واضحة تفرق بها بين شركة نقل الأثاث المحترفة والشركات العشوائية لحماية عفشك وأموالك | متوسطة |
-| 3 | `smart-tv-home-appliances-moving-guide` | نقل الأجهزة الكهربائية والشاشات الكبيرة والثلاجات | الطريقة الصحيحة لفصل وتغليف ونقل الثلاجات السايد باي سايد، الغسالات الأوتوماتيك، وشاشات OLED/QLED بدون تلف | متوسطة |
-| 4 | `villa-duplex-furniture-moving-plan-egypt` | خطة نقل عفش الفلل والدوبلكس الكبيرة في يوم واحد | كيف تدير رويال موفرز VIP نقل أثاث فيلا كاملة مع أثاث الحدائق والمطابخ الكبيرة بطاقم مزدوج وسيارتين مغلقتين | متوسطة |
+| 1 | `furniture-moving-alexandria-smouha-kafr-abdo` | شركة نقل عفش بالإسكندرية سموحة ولوران وكفر عبده | دليل نقل وتغليف الأثاث داخل الإسكندرية (سموحة، سيدي جابر، لوران، كفر عبده، ميامي، برج العرب) ومنها للقاهرة بالونش | متوسطة |
+| 2 | `furniture-moving-helwan-maadi-kornish-hadayek` | نقل عفش حلوان وحدائق حلوان وكورنيش المعادي | خدمة نقل وتغليف الأثاث والأوناش الهيدروليكية في حلوان، حدائق حلوان، وادي حوف، وطرة والمعصرة | متوسطة |
+| 3 | `protecting-marble-glass-tables-moving` | حماية وتغليف رخام السفرة والزجاج والتابلوهات عند النقل | التقنيات الهندسية لحمل وتغليف ألواح الرخام الطبيعي والزجاج المقوس بدون كسر أو شروخ | متوسطة |
+| 4 | `moving-day-children-pets-safety-guide` | تنظيم يوم نقل العفش بوجود أطفال وكبار سن | نصائح عملية لتمرير يوم الانتقال بهدوء وأمان تام عند وجود أطفال رضع أو كبار سن داخل المنزل | متوسطة |
 
 ## 3. جدول النشر والتحديث الموصى به
 - **الدفعة التأسيسية (الدفعة 1):** 8 مقالات أساسية + إرسال `https://shelhaegypt.com/sitemap.xml` إلى Google Search Console.
