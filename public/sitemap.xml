@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://shelhaegypt.com/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://shelhaegypt.com/articles/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -299,6 +299,86 @@
     <image:image>
       <image:loc>https://shelhaegypt.com/assets/images/royal_movers_sofa_wrap.webp</image:loc>
       <image:title>تجهيز وتغليف الأثاث للتخزين طويل المدى: كيف تحفظه من الرطوبة والتلف شهوراً؟</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-moving-helwan-maadi-kornish-hadayek/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/optimized/hydraulic_winch_building.webp</image:loc>
+      <image:title>شركة نقل عفش في حلوان وحدائق حلوان ووادي حوف وكورنيش المعادي بأمان تام</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-moving-faisal-hadayek-ahram-mariouteya/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_winch_villa.webp</image:loc>
+      <image:title>نقل عفش فيصل والمريوطية وحدائق الأهرام: حلول الأدوار العليا والمداخل الضيقة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-moving-mostakbal-city-sarai-suez-road/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_movers_crew_arrival.webp</image:loc>
+      <image:title>نقل عفش المستقبل سيتي وكمبوند سراي وطريق السويس: تجهيز الفلل والشقق الحديثة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-moving-abbasiya-hadayek-elkobba-downtown/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_movers_workers_loading.webp</image:loc>
+      <image:title>نقل عفش العباسية وحدائق القبة ووسط البلد: التعامل الاحترافي مع العمارات التراثية والأبراج</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/protecting-marble-glass-tables-moving/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_delicate_packing.webp</image:loc>
+      <image:title>حماية وتغليف رخام السفرة والزجاج والتابلوهات: كيف تمنع الكسر والشروخ تماماً؟</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/same-day-urgent-furniture-moving-cairo-giza/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/optimized/padded_truck_bed.webp</image:loc>
+      <image:title>نقل عفش فوري وفي نفس اليوم بالقاهرة والجيزة: كيف نجهز نقلك خلال ساعات؟</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/moving-day-children-pets-safety-guide/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/optimized/crew_sofa_wrap.webp</image:loc>
+      <image:title>تنظيم يوم نقل العفش بوجود أطفال وكبار سن: كيف يمر اليوم بهدوء وراحة؟</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/moving-truck-sizes-cairo-giza-guide/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/optimized/before_after_wrap.webp</image:loc>
+      <image:title>مقاسات سيارات نقل العفش المغلقة (4.5م و6م): كيف تختار السيارة المناسبة لشقتك بالقاهرة والجيزة؟</image:title>
     </image:image>
   </url>
 </urlset>
