@@ -64,6 +64,14 @@ export const LuxuryAreasTopShowcase: React.FC<LuxuryAreasTopShowcaseProps> = ({ 
       highlight: 'عناية فائقة بالأنتيكات',
       icon: '💎',
     },
+    {
+      slug: 'agouza-dokki-haram-faisal-downtown',
+      name: 'العجوزة والدقي والهرم وفيصل ووسط البلد',
+      badge: 'أحياء عريقة في قلب القاهرة 🌆',
+      compounds: '',
+      highlight: 'تنزيل من البلكونات',
+      icon: '🌆',
+    },
   ];
 
   return (
