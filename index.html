@@ -63,24 +63,15 @@
       }, true);
     </script>
 
-    <!-- Event snippet for Google Ads Phone Call conversion -->
+    <!-- The old Google Ads phone-call conversion that used to live here was deleted in Google Ads.
+         This function stays as a plain navigator because the React bundle on this page calls it
+         after preventing the default click, so it must still send the visitor to the tel: link.
+         It no longer sends any conversion event. -->
     <script>
       function gtag_report_conversion(url) {
-        var called = false;
-        var callback = function () {
-          if (called) return;
-          called = true;
-          if (typeof(url) != 'undefined') {
-            window.location = url;
-          }
-        };
-        gtag('event', 'conversion', {
-          'send_to': 'AW-18544594401/Zg7tCM6j1r0dEOGb4IpF',
-          'value': 1.0,
-          'currency': 'EGP',
-          'event_callback': callback
-        });
-        setTimeout(callback, 800);
+        if (typeof url != 'undefined') {
+          window.location = url;
+        }
         return false;
       }
     </script>
@@ -381,7 +372,7 @@
             رويال موفرز لنقل وتغليف الأثاث في القاهرة والجيزة، مع فك وتركيب الأثاث والتكييفات وخدمة الونش الهيدروليكي حسب احتياج المكان. سيارات مغلقة ومبطنة وتغليف أوروبي 5 طبقات لحماية الأثاث والأجهزة والزجاج.
           </p>
           <p style="margin:0">
-            <a href="tel:01233391255" onclick="return gtag_report_conversion('tel:01233391255');" style="color:#fbbf24;font-weight:800;margin-left:16px">اتصل الآن: 01233391255</a>
+            <a href="tel:01233391255" style="color:#fbbf24;font-weight:800;margin-left:16px">اتصل الآن: 01233391255</a>
             <a href="https://wa.me/201233391255" style="color:#34d399;font-weight:800;margin-left:16px">تواصل عبر واتساب</a>
             <a href="/articles/" style="color:#7dd3fc;font-weight:800">مقالات وأدلة نقل الأثاث</a>
           </p>
