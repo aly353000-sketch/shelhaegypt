@@ -7,7 +7,12 @@ import { defineConfig, type Plugin } from 'vite';
 function serveStaticArticlesPlugin(): Plugin {
   const rewriteArticles = (req: { url?: string }, res: { statusCode?: number; setHeader: (k: string, v: string) => void; end: (b: string | Buffer) => void }, next: () => void, rootDir: string) => {
     const cleanUrl = (req.url || '').split('?')[0];
-    if (cleanUrl === '/articles' || cleanUrl.startsWith('/articles/')) {
+    if (
+      cleanUrl === '/articles' ||
+      cleanUrl.startsWith('/articles/') ||
+      cleanUrl === '/areas' ||
+      cleanUrl.startsWith('/areas/')
+    ) {
       const normalized = cleanUrl.endsWith('/') ? `${cleanUrl}index.html` : `${cleanUrl}/index.html`;
       const targetPath = path.resolve(rootDir, normalized.replace(/^\//, ''));
       if (fs.existsSync(targetPath) && fs.statSync(targetPath).isFile()) {
