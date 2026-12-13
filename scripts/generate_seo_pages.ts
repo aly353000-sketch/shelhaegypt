@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { SEO_ARTICLES, PLANNED_SEO_BACKLOG } from '../src/data/seoArticles';
+import { LUXURY_AREAS_DATA } from '../src/data/luxuryAreasData';
 import {
   validateArticleRegistry,
   buildArticleHtml,
@@ -36,7 +37,7 @@ for (const article of SEO_ARTICLES) {
 }
 
 // 3. Generate clean sitemap.xml (no #hash fragments)
-const sitemapXml = buildSitemapXml(SEO_ARTICLES, today);
+const sitemapXml = buildSitemapXml(SEO_ARTICLES, today, Object.values(LUXURY_AREAS_DATA));
 fs.writeFileSync(path.resolve('public/sitemap.xml'), sitemapXml, 'utf8');
 if (fs.existsSync(path.resolve('dist'))) {
   fs.writeFileSync(path.resolve('dist/sitemap.xml'), sitemapXml, 'utf8');
