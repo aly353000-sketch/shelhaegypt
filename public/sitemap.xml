@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://shelhaegypt.com/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://shelhaegypt.com/articles/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -379,6 +379,86 @@
     <image:image>
       <image:loc>https://shelhaegypt.com/assets/optimized/before_after_wrap.webp</image:loc>
       <image:title>مقاسات سيارات نقل العفش المغلقة (4.5م و6م): كيف تختار السيارة المناسبة لشقتك بالقاهرة والجيزة؟</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-moving-zahraa-maadi-meiraj-autostrad/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_movers_crew_arrival.webp</image:loc>
+      <image:title>دليل نقل عفش زهراء المعادي والمعراج وطريق الأوتوستراد: تغليف فاخر وأوناش هيدروليكية</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-moving-beit-elwatan-lotus-andalus-new-cairo/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_winch_villa.webp</image:loc>
+      <image:title>نقل عفش بيت الوطن واللوتس والأندلس والقرنفل: تجهيز الانتقال لأرقى أحياء القاهرة الجديدة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-moving-beverly-hills-west-somid-october/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_delicate_packing.webp</image:loc>
+      <image:title>نقل عفش بيفرلي هيلز وغرب سوميد والحي المتميز: معايير الفلل الراقية في زايد وأكتوبر</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-moving-night-shift-weekend-cairo-giza/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/optimized/padded_truck_bed.webp</image:loc>
+      <image:title>نقل العفش ليلاً وفي الويكند بالقاهرة والجيزة: كيف تستغل الهدوء المروري وتنجز نقلك أسرع؟</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-moving-manial-agouza-nile-street/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/optimized/hydraulic_winch_building.webp</image:loc>
+      <image:title>نقل عفش المنيل والروضة والعجوزة وشارع النيل: خدمة دقيقة للأبراج والعمارات النيلية</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-moving-villa-compounds-permits-cairo-giza/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/optimized/corporate_moving_real.webp</image:loc>
+      <image:title>تصاريح دخول سيارات نقل العفش لكمبوندات القاهرة والجيزة: كيف تضمن دخولاً سلساً من البوابة؟</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/moving-kitchen-appliances-cabinets-cairo-giza/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_movers_carpenter_vip.webp</image:loc>
+      <image:title>فك وتغليف ونقل المطابخ الخشب والألوميتال والبلت إن: دليل الحفاظ على مطبخك مثل الجديد</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/moving-salon-antique-gold-leaf-furniture-cairo-giza/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_movers_sofa_wrap.webp</image:loc>
+      <image:title>تغليف ونقل الصالونات المذهبة والأويما والانتريهات الفاتحة: عناية فائقة بالتفاصيل</image:title>
     </image:image>
   </url>
 </urlset>

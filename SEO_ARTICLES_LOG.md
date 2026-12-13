@@ -2,7 +2,7 @@
 
 > **قاعدة منع التكرار (Anti-Cannibalization):** ممنوع نشر مقالتين بنفس الرابط (`slug`) أو نفس الكلمة المفتاحية الرئيسية. يتم فحص هذا السجل تلقائياً في كل عملية بناء عبر `validateArticleRegistry`.
 
-## 1. المقالات المنشورة حالياً (36 مقالات)
+## 1. المقالات المنشورة حالياً (44 مقالات)
 
 | الكود | الدفعة | الرابط (Slug) | الكلمة المفتاحية الرئيسية | تاريخ النشر | الرابط المباشر |
 |---|---|---|---|---|---|
@@ -42,15 +42,23 @@
 | art-034 | الدفعة 5 | `same-day-urgent-furniture-moving-cairo-giza` | نقل عفش فوري وفي نفس اليوم بالقاهرة والجيزة | 2026-12-06 | https://shelhaegypt.com/articles/same-day-urgent-furniture-moving-cairo-giza/ |
 | art-035 | الدفعة 5 | `moving-day-children-pets-safety-guide` | تنظيم يوم نقل العفش بوجود أطفال وكبار سن | 2026-12-06 | https://shelhaegypt.com/articles/moving-day-children-pets-safety-guide/ |
 | art-036 | الدفعة 5 | `moving-truck-sizes-cairo-giza-guide` | مقاسات سيارات نقل العفش المغلقة 4.5م و6م بالقاهرة والجيزة | 2026-12-06 | https://shelhaegypt.com/articles/moving-truck-sizes-cairo-giza-guide/ |
+| art-037 | الدفعة 6 | `furniture-moving-zahraa-maadi-meiraj-autostrad` | نقل عفش زهراء المعادي والمعراج وطريق الأوتوستراد | 2026-12-12 | https://shelhaegypt.com/articles/furniture-moving-zahraa-maadi-meiraj-autostrad/ |
+| art-038 | الدفعة 6 | `furniture-moving-beit-elwatan-lotus-andalus-new-cairo` | نقل عفش بيت الوطن واللوتس والأندلس بالتجمع | 2026-12-12 | https://shelhaegypt.com/articles/furniture-moving-beit-elwatan-lotus-andalus-new-cairo/ |
+| art-039 | الدفعة 6 | `furniture-moving-beverly-hills-west-somid-october` | نقل عفش بيفرلي هيلز وغرب سوميد والحي المتميز | 2026-12-12 | https://shelhaegypt.com/articles/furniture-moving-beverly-hills-west-somid-october/ |
+| art-040 | الدفعة 6 | `furniture-moving-night-shift-weekend-cairo-giza` | نقل العفش ليلاً وفي الويكند بالقاهرة والجيزة | 2026-12-12 | https://shelhaegypt.com/articles/furniture-moving-night-shift-weekend-cairo-giza/ |
+| art-041 | الدفعة 6 | `furniture-moving-manial-agouza-nile-street` | نقل عفش المنيل والعجوزة وشارع النيل بالجيزة | 2026-12-12 | https://shelhaegypt.com/articles/furniture-moving-manial-agouza-nile-street/ |
+| art-042 | الدفعة 6 | `furniture-moving-villa-compounds-permits-cairo-giza` | تصاريح دخول سيارات نقل العفش لكمبوندات القاهرة والجيزة | 2026-12-12 | https://shelhaegypt.com/articles/furniture-moving-villa-compounds-permits-cairo-giza/ |
+| art-043 | الدفعة 6 | `moving-kitchen-appliances-cabinets-cairo-giza` | فك وتغليف ونقل المطابخ الخشب والألوميتال في القاهرة والجيزة | 2026-12-12 | https://shelhaegypt.com/articles/moving-kitchen-appliances-cabinets-cairo-giza/ |
+| art-044 | الدفعة 6 | `moving-salon-antique-gold-leaf-furniture-cairo-giza` | تغليف ونقل الصالونات المذهبة والأويما والفرش الفاخر بالقاهرة | 2026-12-12 | https://shelhaegypt.com/articles/moving-salon-antique-gold-leaf-furniture-cairo-giza/ |
 
 ## 2. خطة المقالات القادمة (غير مكررة — الدفعات القادمة)
 
 | # | الرابط المقترح | الكلمة المفتاحية المستهدفة | الموضوع | الأولوية |
 |---|---|---|---|---|
-| 1 | `furniture-moving-zahraa-maadi-meiraj-autostrad` | نقل عفش زهراء المعادي والمعراج وطريق الأوتوستراد | دليل نقل وتغليف الأثاث في زهراء المعادي ومدينة المعراج ودجلة المعادي بالونش الهيدروليكي | متوسطة |
-| 2 | `furniture-moving-beit-elwatan-lotus-andalus-new-cairo` | نقل عفش بيت الوطن واللوتس والأندلس بالتجمع | خدمة نقل وتغليف الأثاث الفاخر إلى أحياء بيت الوطن واللوتس والأندلس والقرنفل بالقاهرة الجديدة | متوسطة |
-| 3 | `furniture-moving-beverly-hills-west-somid-october` | نقل عفش بيفرلي هيلز وغرب سوميد والحي المتميز | نقل أثاث الفلل والقصور في بيفرلي هيلز والربوة وغرب سوميد والحي المتميز بأكتوبر والشيخ زايد | متوسطة |
-| 4 | `furniture-moving-night-shift-weekend-cairo-giza` | نقل العفش ليلاً وفي الويكند بالقاهرة والجيزة لتفادي الزحام | مميزات جدولة نقل الأثاث في نهاية الأسبوع أو الساعات الهادئة للشركات والأسر في القاهرة والجيزة | متوسطة |
+| 1 | `furniture-moving-sheraton-almaza-nozha-cairo` | نقل عفش مساكن شيراتون وألماظة والنزهة الجديدة | دليل نقل وتغليف الأثاث في مساكن شيراتون والميريلاند وألماظة والنزهة الجديدة بالونش الهيدروليكي | متوسطة |
+| 2 | `furniture-moving-hyde-park-mountain-view-tagamoa` | نقل عفش هايد بارك وماونتن فيو وزد إيست بالتجمع | خدمة نقل وتغليف الفلل والشقق إلى كمبوندات هايد بارك وماونتن فيو آي سيتي وزد إيست بالتجمع الخامس | متوسطة |
+| 3 | `moving-home-gym-treadmill-massage-chair-cairo-giza` | نقل أجهزة الجيم المنزلي والمشايات الكهربائية وكراسي المساج بالقاهرة | طريقة فك وتغليف ونقل المشايات الرياضية وأجهزة المالتي جيم وكراسي المساج الثقيلة بأمان في القاهرة والجيزة | متوسطة |
+| 4 | `moving-dressing-room-glass-wardrobes-cairo-giza` | فك ونقل الدريسنج روم الزجاج والليد والإكسسوارات بالقاهرة والجيزة | دليل فك وحدات الدريسنج روم الزجاجية المزودة بإضاءة LED وإعادة تركيبها وضبطها بدون تلف | متوسطة |
 
 ## 3. جدول النشر والتحديث الموصى به
 - **الدفعة التأسيسية (الدفعة 1):** 8 مقالات أساسية + إرسال `https://shelhaegypt.com/sitemap.xml` إلى Google Search Console.
