@@ -12,6 +12,23 @@
       gtag('config', 'AW-18544594401');
       gtag('config', 'G-2TFJ7D161W');
     </script>
+    <!-- Google Ads conversion: tap on a phone number link (tel:) anywhere on the site -->
+    <script>
+      document.addEventListener('click', function (event) {
+        var target = event.target;
+        var link = target && target.closest ? target.closest('a[href^="tel:"]') : null;
+        if (!link && target && target.closest) {
+          var a = target.closest('a');
+          var raw = a && a.getAttribute('href');
+          if (raw && raw.replace(/^\s+/, '').toLowerCase().indexOf('tel:') === 0) { link = a; }
+        }
+        if (!link) return;
+        if (typeof gtag === 'function') {
+          gtag('event', 'conversion', { 'send_to': 'AW-18544594401/kfg6CIHH3ssdEOGb4IpF' });
+        }
+      }, true);
+    </script>
+
     <script>
       function gtag_report_conversion(url) {
         var called = false;
