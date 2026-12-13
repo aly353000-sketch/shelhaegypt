@@ -1,4 +1,5 @@
 import type { SeoArticle, PlannedSeoTopic } from '../data/seoArticles';
+import type { LuxuryAreaDetail } from '../data/luxuryAreasData';
 
 export const SITE_DOMAIN = 'https://shelhaegypt.com';
 export const PHONE_DISPLAY = '01233391255';
@@ -113,7 +114,7 @@ export function escapeXml(str: string): string {
     .replace(/'/g, '&apos;');
 }
 
-function buildSharedHeadScripts(): string {
+export function buildSharedHeadScripts(): string {
   return `    <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=${ADS_ID}"></script>
     <script>
@@ -167,7 +168,7 @@ function buildSharedHeadScripts(): string {
     </script>`;
 }
 
-function buildSharedStyles(): string {
+export function buildSharedStyles(): string {
   return `    <style>
       :root {
         --bg: #020b18;
@@ -261,7 +262,7 @@ function buildSharedStyles(): string {
     </style>`;
 }
 
-function buildHeaderHtml(): string {
+export function buildHeaderHtml(): string {
   return `    <div class="topbar">
       <div class="topbar-inner">
         <span>متاحون 24 ساعة طوال الأسبوع — تغليف أوروبي 5 طبقات وأوناش هيدروليكية</span>
@@ -279,6 +280,7 @@ function buildHeaderHtml(): string {
         </a>
         <nav aria-label="التنقل الرئيسي" class="nav-links">
           <a href="/">الصفحة الرئيسية</a>
+          <a href="/areas/">مناطق الخدمة</a>
           <a href="/articles/">مقالات وأدلة النقل</a>
           <a href="/#interactive-services">الخدمات</a>
           <a href="/#quick-contact">حجز معاينة مجانية</a>
@@ -287,7 +289,7 @@ function buildHeaderHtml(): string {
     </header>`;
 }
 
-function buildStickyCtaHtml(waUrl: string): string {
+export function buildStickyCtaHtml(waUrl: string): string {
   return `    <div class="sticky-mobile-cta" role="region" aria-label="التواصل السريع">
       <a class="btn btn-wa" href="${escapeHtml(waUrl)}" target="_blank" rel="noopener noreferrer">احجز عبر واتساب</a>
       <a class="btn btn-call" href="tel:${PHONE_DISPLAY}" onclick="return gtag_report_conversion('tel:${PHONE_DISPLAY}');">اتصل الآن: <span dir="ltr">${PHONE_DISPLAY}</span></a>
@@ -619,7 +621,11 @@ ${buildStickyCtaHtml(waUrl)}
 `;
 }
 
-export function buildSitemapXml(articles: SeoArticle[], todayIso: string): string {
+export function buildSitemapXml(
+  articles: SeoArticle[],
+  todayIso: string,
+  areas: LuxuryAreaDetail[] = []
+): string {
   const lines: string[] = [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
@@ -657,6 +663,27 @@ export function buildSitemapXml(articles: SeoArticle[], todayIso: string): strin
     lines.push(`      <image:title>${escapeXml(article.h1)}</image:title>`);
     lines.push('    </image:image>');
     lines.push('  </url>');
+  }
+
+  if (areas.length > 0) {
+    lines.push('  <url>');
+    lines.push(`    <loc>${SITE_DOMAIN}/areas/</loc>`);
+    lines.push(`    <lastmod>${todayIso}</lastmod>`);
+    lines.push('    <changefreq>monthly</changefreq>');
+    lines.push('    <priority>0.9</priority>');
+    lines.push('  </url>');
+    for (const area of areas) {
+      lines.push('  <url>');
+      lines.push(`    <loc>${SITE_DOMAIN}/areas/${area.slug}/</loc>`);
+      lines.push(`    <lastmod>${todayIso}</lastmod>`);
+      lines.push('    <changefreq>monthly</changefreq>');
+      lines.push('    <priority>0.85</priority>');
+      lines.push('    <image:image>');
+      lines.push(`      <image:loc>${SITE_DOMAIN}${area.coverImage}</image:loc>`);
+      lines.push(`      <image:title>${escapeXml(area.fullName)}</image:title>`);
+      lines.push('    </image:image>');
+      lines.push('  </url>');
+    }
   }
 
   lines.push('</urlset>');
