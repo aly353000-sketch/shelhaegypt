@@ -5,28 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     
     <!-- Google tag (gtag.js) -->
-    <script>
-      /* Load gtag.js after the page is idle or on first interaction (the dataLayer stub below queues events until then) */
-      (function() {
-        var loaded = false;
-        function loadGtag() {
-          if (loaded) return;
-          loaded = true;
-          var s = document.createElement('script');
-          s.async = true;
-          s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18544594401';
-          document.head.appendChild(s);
-        }
-        if (document.readyState === 'complete') {
-          setTimeout(loadGtag, 4000);
-        } else {
-          window.addEventListener('load', function() { setTimeout(loadGtag, 4000); }, { once: true });
-        }
-        ['pointerdown', 'keydown', 'scroll'].forEach(function(evt) {
-          window.addEventListener(evt, loadGtag, { once: true, passive: true });
-        });
-      })();
-    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18544594401"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
@@ -48,6 +27,15 @@
 
     <!-- Google Ads conversion: tap on a phone number link (tel:) anywhere on the site -->
     <script>
+      var __callConvAt = 0;
+      function __sendCallConversion(done) {
+        var now = Date.now();
+        if (now - __callConvAt < 1000) { if (done) { done(); } return; }
+        __callConvAt = now;
+        if (typeof gtag === 'function') {
+          gtag('event', 'conversion', { 'send_to': 'AW-18544594401/kfg6CIHH3ssdEOGb4IpF', 'event_callback': done || function () {} });
+        } else if (done) { done(); }
+      }
       document.addEventListener('click', function (event) {
         var target = event.target;
         var link = target && target.closest ? target.closest('a[href^="tel:"]') : null;
@@ -57,9 +45,7 @@
           if (raw && raw.replace(/^\s+/, '').toLowerCase().indexOf('tel:') === 0) { link = a; }
         }
         if (!link) return;
-        if (typeof gtag === 'function') {
-          gtag('event', 'conversion', { 'send_to': 'AW-18544594401/kfg6CIHH3ssdEOGb4IpF' });
-        }
+        __sendCallConversion();
       }, true);
     </script>
 
@@ -69,9 +55,15 @@
          It no longer sends any conversion event. -->
     <script>
       function gtag_report_conversion(url) {
-        if (typeof url != 'undefined') {
+        if (typeof url == 'undefined') { return false; }
+        var navigated = false;
+        var go = function () {
+          if (navigated) { return; }
+          navigated = true;
           window.location = url;
-        }
+        };
+        __sendCallConversion(go);
+        setTimeout(go, 800);
         return false;
       }
     </script>
