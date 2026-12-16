@@ -2,7 +2,7 @@
 
 > **قاعدة منع التكرار (Anti-Cannibalization):** ممنوع نشر مقالتين بنفس الرابط (`slug`) أو نفس الكلمة المفتاحية الرئيسية. يتم فحص هذا السجل تلقائياً في كل عملية بناء عبر `validateArticleRegistry`.
 
-## 1. المقالات المنشورة حالياً (44 مقالات)
+## 1. المقالات المنشورة حالياً (52 مقالات)
 
 | الكود | الدفعة | الرابط (Slug) | الكلمة المفتاحية الرئيسية | تاريخ النشر | الرابط المباشر |
 |---|---|---|---|---|---|
@@ -50,15 +50,23 @@
 | art-042 | الدفعة 6 | `furniture-moving-villa-compounds-permits-cairo-giza` | تصاريح دخول سيارات نقل العفش لكمبوندات القاهرة والجيزة | 2026-12-12 | https://shelhaegypt.com/articles/furniture-moving-villa-compounds-permits-cairo-giza/ |
 | art-043 | الدفعة 6 | `moving-kitchen-appliances-cabinets-cairo-giza` | فك وتغليف ونقل المطابخ الخشب والألوميتال في القاهرة والجيزة | 2026-12-12 | https://shelhaegypt.com/articles/moving-kitchen-appliances-cabinets-cairo-giza/ |
 | art-044 | الدفعة 6 | `moving-salon-antique-gold-leaf-furniture-cairo-giza` | تغليف ونقل الصالونات المذهبة والأويما والفرش الفاخر بالقاهرة | 2026-12-12 | https://shelhaegypt.com/articles/moving-salon-antique-gold-leaf-furniture-cairo-giza/ |
+| art-045 | الدفعة 7 | `furniture-moving-sheraton-almaza-nozha-cairo` | نقل عفش مساكن شيراتون وألماظة والنزهة الجديدة | 2026-12-16 | https://shelhaegypt.com/articles/furniture-moving-sheraton-almaza-nozha-cairo/ |
+| art-046 | الدفعة 7 | `furniture-moving-hyde-park-mountain-view-tagamoa` | نقل عفش هايد بارك وماونتن فيو وزد إيست بالتجمع | 2026-12-16 | https://shelhaegypt.com/articles/furniture-moving-hyde-park-mountain-view-tagamoa/ |
+| art-047 | الدفعة 7 | `moving-home-gym-treadmill-massage-chair-cairo-giza` | نقل أجهزة الجيم المنزلي والمشايات الكهربائية وكراسي المساج بالقاهرة | 2026-12-16 | https://shelhaegypt.com/articles/moving-home-gym-treadmill-massage-chair-cairo-giza/ |
+| art-048 | الدفعة 7 | `moving-dressing-room-glass-wardrobes-cairo-giza` | فك ونقل الدريسنج روم الزجاج والليد والإكسسوارات بالقاهرة والجيزة | 2026-12-16 | https://shelhaegypt.com/articles/moving-dressing-room-glass-wardrobes-cairo-giza/ |
+| art-049 | الدفعة 7 | `insured-furniture-moving-written-guarantee-cairo-giza` | شركة نقل عفش بضمان مكتوب ضد الخدش والكسر بالقاهرة والجيزة | 2026-12-16 | https://shelhaegypt.com/articles/insured-furniture-moving-written-guarantee-cairo-giza/ |
+| art-050 | الدفعة 7 | `high-rise-hydraulic-winch-above-10th-floor-cairo-giza` | ونش رفع أثاث للأدوار العالية فوق الدور العاشر بالقاهرة والجيزة | 2026-12-16 | https://shelhaegypt.com/articles/high-rise-hydraulic-winch-above-10th-floor-cairo-giza/ |
+| art-051 | الدفعة 7 | `furniture-moving-banafsag-yasmine-narges-new-cairo` | نقل عفش البنفسج والياسمين والنرجس والقرنفل بالتجمع | 2026-12-16 | https://shelhaegypt.com/articles/furniture-moving-banafsag-yasmine-narges-new-cairo/ |
+| art-052 | الدفعة 7 | `turnkey-full-service-furniture-moving-cairo-giza` | خدمة نقل عفش شاملة فك وتغليف وتركيب تسليم مفتاح بالقاهرة والجيزة | 2026-12-16 | https://shelhaegypt.com/articles/turnkey-full-service-furniture-moving-cairo-giza/ |
 
 ## 2. خطة المقالات القادمة (غير مكررة — الدفعات القادمة)
 
 | # | الرابط المقترح | الكلمة المفتاحية المستهدفة | الموضوع | الأولوية |
 |---|---|---|---|---|
-| 1 | `furniture-moving-sheraton-almaza-nozha-cairo` | نقل عفش مساكن شيراتون وألماظة والنزهة الجديدة | دليل نقل وتغليف الأثاث في مساكن شيراتون والميريلاند وألماظة والنزهة الجديدة بالونش الهيدروليكي | متوسطة |
-| 2 | `furniture-moving-hyde-park-mountain-view-tagamoa` | نقل عفش هايد بارك وماونتن فيو وزد إيست بالتجمع | خدمة نقل وتغليف الفلل والشقق إلى كمبوندات هايد بارك وماونتن فيو آي سيتي وزد إيست بالتجمع الخامس | متوسطة |
-| 3 | `moving-home-gym-treadmill-massage-chair-cairo-giza` | نقل أجهزة الجيم المنزلي والمشايات الكهربائية وكراسي المساج بالقاهرة | طريقة فك وتغليف ونقل المشايات الرياضية وأجهزة المالتي جيم وكراسي المساج الثقيلة بأمان في القاهرة والجيزة | متوسطة |
-| 4 | `moving-dressing-room-glass-wardrobes-cairo-giza` | فك ونقل الدريسنج روم الزجاج والليد والإكسسوارات بالقاهرة والجيزة | دليل فك وحدات الدريسنج روم الزجاجية المزودة بإضاءة LED وإعادة تركيبها وضبطها بدون تلف | متوسطة |
+| 1 | `furniture-moving-degla-sarayat-maadi-villas` | نقل عفش سرايات ودجلة وثكنات المعادي للفلل والعمارات | دليل نقل وتغليف عفش الفلل التراثية والشقق الفاخرة في سرايات ودجلة وثكنات المعادي | عالية |
+| 2 | `furniture-moving-abbas-elakkad-makram-ebeid-nasr-city` | نقل عفش عباس العقاد ومكرم عبيد والمنطقة السادسة بمدينة نصر | خدمة ونش رفع الأثاث والسيارات المغلقة لأبراج وعمارات عباس العقاد ومكرم عبيد والطيران بمدينة نصر | عالية |
+| 3 | `furniture-moving-october-districts-palm-hills-cairo-giza` | نقل عفش أحياء 6 أكتوبر وبالم هيلز والحصري ومحور 26 يوليو | خطة نقل وتغليف الأثاث بين أحياء 6 أكتوبر (الأول حتى الثامن) وميدان الحصري وبالم هيلز بالونش | عالية |
+| 4 | `moving-heavy-safes-pool-tables-cairo-giza` | نقل الخزن الحديدية الثقيلة وطاولات البلياردو في القاهرة والجيزة | معدات وونش رفع ونقل الخزائن الحديدية المصفحة وطاولات البلياردو الرخامية بأمان تام | متوسطة |
 
 ## 3. جدول النشر والتحديث الموصى به
 - **الدفعة التأسيسية (الدفعة 1):** 8 مقالات أساسية + إرسال `https://shelhaegypt.com/sitemap.xml` إلى Google Search Console.

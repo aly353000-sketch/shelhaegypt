@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://shelhaegypt.com/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://shelhaegypt.com/articles/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -459,6 +459,86 @@
     <image:image>
       <image:loc>https://shelhaegypt.com/assets/images/royal_movers_sofa_wrap.webp</image:loc>
       <image:title>تغليف ونقل الصالونات المذهبة والأويما والانتريهات الفاتحة: عناية فائقة بالتفاصيل</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-moving-sheraton-almaza-nozha-cairo/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_movers_crew_arrival.webp</image:loc>
+      <image:title>نقل عفش مساكن شيراتون وألماظة والنزهة الجديدة: سرعة تنفيذ بالونش في الشوارع الحيوية</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-moving-hyde-park-mountain-view-tagamoa/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_winch_villa.webp</image:loc>
+      <image:title>نقل عفش هايد بارك وماونتن فيو وزد إيست بالتجمع الخامس: خدمة VIP للفلل والشقق الفاخرة</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/moving-home-gym-treadmill-massage-chair-cairo-giza/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/optimized/padded_truck_bed.webp</image:loc>
+      <image:title>نقل أجهزة الجيم المنزلي والمشايات الكهربائية وكراسي المساج في القاهرة والجيزة بدون أعطال</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/moving-dressing-room-glass-wardrobes-cairo-giza/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_movers_carpenter_vip.webp</image:loc>
+      <image:title>فك ونقل الدريسنج روم الزجاج وإضاءة الليد والإكسسوارات: كيف يعود بتصميمه الدقيق؟</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/insured-furniture-moving-written-guarantee-cairo-giza/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_delicate_packing.webp</image:loc>
+      <image:title>شركة نقل عفش بضمان مكتوب ضد الخدش والكسر بالقاهرة والجيزة: معايير الثقة الحقيقية</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/high-rise-hydraulic-winch-above-10th-floor-cairo-giza/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/optimized/hydraulic_winch_building.webp</image:loc>
+      <image:title>ونش رفع أثاث للأدوار العالية والأبراج فوق الدور العاشر في القاهرة والجيزة: أقصى ارتفاع بأمان</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-moving-banafsag-yasmine-narges-new-cairo/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_movers_sofa_wrap.webp</image:loc>
+      <image:title>نقل عفش البنفسج والياسمين والنرجس والقرنفل بالتجمع: خدمة دقيقة لأحياء الفيلات والعمارات</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/turnkey-full-service-furniture-moving-cairo-giza/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/optimized/corporate_moving_real.webp</image:loc>
+      <image:title>نقل عفش شامل فك وتغليف وتركيب (تسليم مفتاح) في القاهرة والجيزة بدون أي مجهود منك</image:title>
     </image:image>
   </url>
   <url>

@@ -11,8 +11,8 @@ import {
   ADS_CONVERSION_SEND_TO,
 } from './seoArticles';
 
-test('Batches 1-6 SEO articles registry passes anti-duplication & SEO checks', () => {
-  assert.equal(SEO_ARTICLES.length, 44);
+test('Batches 1-7 SEO articles registry passes anti-duplication & SEO checks', () => {
+  assert.equal(SEO_ARTICLES.length, 52);
   const res = validateArticleRegistry(SEO_ARTICLES, PLANNED_SEO_BACKLOG);
   assert.equal(res.valid, true, `Validation errors: ${res.errors.join('; ')}`);
 });
@@ -60,7 +60,7 @@ test('Generated article HTML contains canonical, valid JSON-LD schemas, correct 
   assert.deepEqual(types, ['Article', 'BreadcrumbList', 'FAQPage']);
 });
 
-test('Generated articles index HTML links to all 44 published articles', () => {
+test('Generated articles index HTML links to all 52 published articles', () => {
   const html = buildArticlesIndexHtml(SEO_ARTICLES);
   assert.ok(html.includes(`<link rel="canonical" href="${SITE_DOMAIN}/articles/" />`));
   assert.ok(html.includes('https://www.googletagmanager.com/gtag/js?id=AW-18544594401'));
@@ -78,8 +78,8 @@ test('Generated articles index HTML links to all 44 published articles', () => {
   }
 });
 
-test('Generated sitemap.xml has zero hash fragments and lists homepage, hub, and all 44 articles', () => {
-  const xml = buildSitemapXml(SEO_ARTICLES, '2026-12-12');
+test('Generated sitemap.xml has zero hash fragments and lists homepage, hub, and all 52 articles', () => {
+  const xml = buildSitemapXml(SEO_ARTICLES, '2026-12-16');
   assert.ok(!xml.includes('#'), 'Sitemap must not contain #hash fragment URLs');
   assert.ok(!xml.includes('Screenshot_'), 'Sitemap must not expose private screenshots');
   assert.ok(xml.includes(`<loc>${SITE_DOMAIN}/</loc>`));
