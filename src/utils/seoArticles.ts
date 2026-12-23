@@ -114,6 +114,70 @@ export function escapeXml(str: string): string {
     .replace(/'/g, '&apos;');
 }
 
+const MOBILE_NAV_STYLES = `    <style id="mnav">
+      /* Mobile header: compact sticky bar + hamburger (static article/area pages) */
+      header.site-header .nav-toggle { display: none; align-items: center; justify-content: center; flex-direction: column; gap: 5px; width: 44px; height: 44px; padding: 0; border-radius: 12px; border: 1px solid var(--border); background: rgba(7, 29, 61, 0.85); cursor: pointer; flex: 0 0 auto; }
+      header.site-header .nav-toggle span { display: block; width: 20px; height: 2px; border-radius: 2px; background: var(--gold); transition: transform 0.2s ease, opacity 0.2s ease; }
+      header.site-header.nav-open .nav-toggle span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+      header.site-header.nav-open .nav-toggle span:nth-child(2) { opacity: 0; }
+      header.site-header.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+      @media (max-width: 767.98px) {
+        .topbar { font-size: 11px; line-height: 1.5; padding: 5px 12px; }
+        .topbar-inner { gap: 2px; }
+        header.site-header { backdrop-filter: none; -webkit-backdrop-filter: none; background: #020b18; }
+        header.site-header .nav-inner { position: relative; flex-wrap: nowrap; padding: 8px 12px; gap: 8px; }
+        header.site-header .brand { order: 0; min-width: 0; gap: 8px; }
+        header.site-header .brand img { width: 34px; height: 34px; border-radius: 9px; }
+        header.site-header .brand-title { font-size: 15px; }
+        header.site-header .brand-sub { font-size: 9px; letter-spacing: 0.05em; }
+        header.site-header .nav-toggle { display: inline-flex; order: 2; }
+        header.site-header .nav-links { order: 1; display: none; }
+        header.site-header.nav-open .nav-links {
+          display: flex; flex-direction: column; align-items: stretch; gap: 2px;
+          position: absolute; top: 100%; inset-inline: 0;
+          background: #020b18; border-bottom: 1px solid var(--border);
+          padding: 8px 10px 10px; max-height: 70vh; overflow-y: auto;
+          box-shadow: 0 14px 28px rgba(0, 0, 0, 0.45);
+        }
+        header.site-header.nav-open .nav-links a { padding: 12px 10px; font-size: 15px; border-radius: 10px; }
+      }
+    </style>`;
+
+const MOBILE_NAV_SCRIPT = `    <script id="mnav-js">
+      (function () {
+        function init() {
+          var header = document.querySelector('header.site-header');
+          if (!header) return;
+          var btn = header.querySelector('.nav-toggle');
+          var nav = header.querySelector('.nav-links');
+          if (!btn || !nav) return;
+          function setOpen(open) {
+            header.classList.toggle('nav-open', open);
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+            btn.setAttribute('aria-label', open ? 'إغلاق القائمة' : 'فتح القائمة');
+          }
+          btn.addEventListener('click', function (event) {
+            event.preventDefault();
+            setOpen(!header.classList.contains('nav-open'));
+          });
+          nav.addEventListener('click', function (event) {
+            if (event.target.closest('a')) setOpen(false);
+          });
+          document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape') setOpen(false);
+          });
+          document.addEventListener('click', function (event) {
+            if (header.classList.contains('nav-open') && !header.contains(event.target)) setOpen(false);
+          });
+        }
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', init);
+        } else {
+          init();
+        }
+      })();
+    </script>`;
+
 export function buildSharedHeadScripts(): string {
   return `    <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=${ADS_ID}"></script>
@@ -165,7 +229,8 @@ export function buildSharedHeadScripts(): string {
           gtag('event', 'conversion', { send_to: '${ADS_CONVERSION_SEND_TO}', value: 1.0, currency: 'EGP', event_category: 'lead', event_label: 'WhatsApp' });
         }
       }, { capture: true });
-    </script>`;
+    </script>
+${MOBILE_NAV_SCRIPT}`;
 }
 
 export function buildSharedStyles(): string {
@@ -259,7 +324,8 @@ export function buildSharedStyles(): string {
       @media (min-width: 768px) {
         .sticky-mobile-cta { padding: 10px 24px; }
       }
-    </style>`;
+    </style>
+${MOBILE_NAV_STYLES}`;
 }
 
 export function buildHeaderHtml(): string {
@@ -271,6 +337,7 @@ export function buildHeaderHtml(): string {
     </div>
     <header class="site-header">
       <div class="nav-inner">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="فتح القائمة"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
         <a href="/" class="brand">
           <img src="/assets/logos/royal_movers_logo_sm.webp" alt="شعار رويال موفرز VIP" width="44" height="44" />
           <span>
@@ -278,7 +345,7 @@ export function buildHeaderHtml(): string {
             <span class="brand-sub" dir="ltr">ROYAL MOVERS VIP</span>
           </span>
         </a>
-        <nav aria-label="التنقل الرئيسي" class="nav-links">
+        <nav id="site-nav" aria-label="التنقل الرئيسي" class="nav-links">
           <a href="/">الصفحة الرئيسية</a>
           <a href="/areas/">مناطق الخدمة</a>
           <a href="/articles/">مقالات وأدلة النقل</a>
