@@ -331,7 +331,7 @@ ${MOBILE_NAV_STYLES}`;
 export function buildHeaderHtml(): string {
   return `    <div class="topbar">
       <div class="topbar-inner">
-        <span>بنشتغل في القاهرة والجيزة، وعندنا فرع في المنيا، وبننقل لأي محافظة في مصر</span>
+        <span>أساسنا القاهرة والجيزة، وبننقل لأي مكان في مصر</span>
         <span>الخط الساخن الموحد: <a href="tel:${PHONE_DISPLAY}" onclick="return gtag_report_conversion('tel:${PHONE_DISPLAY}');" dir="ltr">${PHONE_DISPLAY}</a></span>
       </div>
     </div>
