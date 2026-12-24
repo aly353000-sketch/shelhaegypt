@@ -569,7 +569,7 @@ ${relatedHtml}
     <footer class="site-footer">
       <p>© ${new Date().getFullYear()} شركة رويال موفرز لنقل وتغليف الأثاث في القاهرة والجيزة — الخط الساخن: <a href="tel:${PHONE_DISPLAY}" onclick="return gtag_report_conversion('tel:${PHONE_DISPLAY}');" dir="ltr">${PHONE_DISPLAY}</a></p>
       <p><a href="/">العودة إلى الصفحة الرئيسية</a> · <a href="/articles/">تصفح جميع المقالات</a></p>
-      <p class="footer-address" style="padding-bottom:26px">العنوان: ثاني القاهرة الجديدة، القاهرة · <a href="/about/">من نحن</a> · <a href="/contact/">اتصل بنا</a> · <a href="/privacy/">سياسة الخصوصية</a></p>
+      <p class="footer-address" style="padding-bottom:26px">العنوان: القاهرة الجديدة، القاهرة · <a href="/about/">من نحن</a> · <a href="/contact/">اتصل بنا</a> · <a href="/privacy/">سياسة الخصوصية</a></p>
     </footer>
 ${buildStickyCtaHtml(waUrl)}
   </body>
@@ -682,7 +682,7 @@ ${cardsHtml}
     <footer class="site-footer">
       <p>© ${new Date().getFullYear()} شركة رويال موفرز VIP لنقل وتغليف الأثاث بمصر — الخط الساخن: <a href="tel:${PHONE_DISPLAY}" onclick="return gtag_report_conversion('tel:${PHONE_DISPLAY}');" dir="ltr">${PHONE_DISPLAY}</a></p>
       <p><a href="/">العودة إلى الصفحة الرئيسية</a></p>
-      <p class="footer-address" style="padding-bottom:26px">العنوان: ثاني القاهرة الجديدة، القاهرة · <a href="/about/">من نحن</a> · <a href="/contact/">اتصل بنا</a> · <a href="/privacy/">سياسة الخصوصية</a></p>
+      <p class="footer-address" style="padding-bottom:26px">العنوان: القاهرة الجديدة، القاهرة · <a href="/about/">من نحن</a> · <a href="/contact/">اتصل بنا</a> · <a href="/privacy/">سياسة الخصوصية</a></p>
     </footer>
 ${buildStickyCtaHtml(waUrl)}
   </body>
