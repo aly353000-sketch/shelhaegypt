@@ -350,7 +350,7 @@ export function buildHeaderHtml(): string {
           <a href="/areas/">مناطق الخدمة</a>
           <a href="/articles/">مقالات وأدلة النقل</a>
           <a href="/#interactive-services">الخدمات</a>
-          <a href="/#quick-contact">حجز معاينة مجانية</a>
+          <a href="https://wa.me/201233391255?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9%20%D9%88%D9%86%D9%82%D9%84%20%D8%A3%D8%AB%D8%A7%D8%AB%20%D8%B4%D8%A7%D9%85%D9%84%20%D9%85%D8%B9%20%D8%B1%D9%88%D9%8A%D8%A7%D9%84%20%D9%85%D9%88%D9%81%D8%B1%D8%B2%20VIP" target="_blank" rel="noopener noreferrer">حجز معاينة مجانية</a>
         </nav>
       </div>
     </header>`;
@@ -569,6 +569,7 @@ ${relatedHtml}
     <footer class="site-footer">
       <p>© ${new Date().getFullYear()} شركة رويال موفرز لنقل وتغليف الأثاث في القاهرة والجيزة — الخط الساخن: <a href="tel:${PHONE_DISPLAY}" onclick="return gtag_report_conversion('tel:${PHONE_DISPLAY}');" dir="ltr">${PHONE_DISPLAY}</a></p>
       <p><a href="/">العودة إلى الصفحة الرئيسية</a> · <a href="/articles/">تصفح جميع المقالات</a></p>
+      <p class="footer-address" style="padding-bottom:26px">العنوان: ثاني القاهرة الجديدة، القاهرة · <a href="/about/">من نحن</a> · <a href="/contact/">اتصل بنا</a> · <a href="/privacy/">سياسة الخصوصية</a></p>
     </footer>
 ${buildStickyCtaHtml(waUrl)}
   </body>
@@ -681,6 +682,7 @@ ${cardsHtml}
     <footer class="site-footer">
       <p>© ${new Date().getFullYear()} شركة رويال موفرز VIP لنقل وتغليف الأثاث بمصر — الخط الساخن: <a href="tel:${PHONE_DISPLAY}" onclick="return gtag_report_conversion('tel:${PHONE_DISPLAY}');" dir="ltr">${PHONE_DISPLAY}</a></p>
       <p><a href="/">العودة إلى الصفحة الرئيسية</a></p>
+      <p class="footer-address" style="padding-bottom:26px">العنوان: ثاني القاهرة الجديدة، القاهرة · <a href="/about/">من نحن</a> · <a href="/contact/">اتصل بنا</a> · <a href="/privacy/">سياسة الخصوصية</a></p>
     </footer>
 ${buildStickyCtaHtml(waUrl)}
   </body>
