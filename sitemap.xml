@@ -32,16 +32,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://shelhaegypt.com/articles/furniture-moving-sheikh-zayed-october/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://shelhaegypt.com/assets/images/royal_movers_crew_arrival.webp</image:loc>
-      <image:title>شركة نقل عفش في الشيخ زايد و6 أكتوبر: خطوات الانتقال الآمن للفلل والكمبوندات</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://shelhaegypt.com/articles/furniture-moving-madinaty-rehab-shorouk/</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -748,6 +738,26 @@
     <image:image>
       <image:loc>https://shelhaegypt.com/assets/images/royal_movers_carpenter_vip.webp</image:loc>
       <image:title>فك غرفة نوم بترتيب وترقيم قبل نقل الأثاث في 6 أكتوبر</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-moving-sheikh-zayed/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_movers_crew_arrival.webp</image:loc>
+      <image:title>طاقم رويال موفرز VIP أثناء نقل أثاث فيلا في الشيخ زايد</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shelhaegypt.com/articles/furniture-moving-october/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://shelhaegypt.com/assets/images/royal_movers_workers_loading.webp</image:loc>
+      <image:title>فريق رويال موفرز VIP أثناء تحميل الأثاث في 6 أكتوبر</image:title>
     </image:image>
   </url>
 </urlset>
