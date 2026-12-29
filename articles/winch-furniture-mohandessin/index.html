@@ -1,4 +1,94 @@
-<title>ونش رفع أثاث في المهندسين: أبراج ومصاعد ضيقة وشوارع مزدحمة</title>
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18544594401"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-18544594401');
+      gtag('config', 'G-2TFJ7D161W');
+    </script>
+    <script>
+      function gtag_report_conversion(url) {
+        var called = false;
+        var callback = function () {
+          if (called) return;
+          called = true;
+          if (typeof(url) != 'undefined') {
+            window.location = url;
+          }
+        };
+        gtag('event', 'conversion', {
+          'send_to': 'AW-18544594401/Zg7tCM6j1r0dEOGb4IpF',
+          'value': 1.0,
+          'currency': 'EGP',
+          'event_callback': callback
+        });
+        setTimeout(callback, 800);
+        return false;
+      }
+    </script>
+    <script>
+      document.addEventListener('click', function(event) {
+        var link = event.target && event.target.closest ? event.target.closest('a') : null;
+        if (!link || !link.href) return;
+        var href = link.href.trim();
+        var now = Date.now();
+        window.__lastGaEventTime = window.__lastGaEventTime || {};
+        if (href.indexOf('tel:') === 0) {
+          var phoneNumber = href.replace('tel:', '').trim();
+          var phoneKey = 'phone_' + phoneNumber;
+          if (window.__lastGaEventTime[phoneKey] && (now - window.__lastGaEventTime[phoneKey] < 800)) return;
+          window.__lastGaEventTime[phoneKey] = now;
+          gtag('event', 'phone_click', { phone_number: phoneNumber, link_url: href, event_category: 'engagement', event_label: phoneNumber });
+        } else if (href.indexOf('wa.me') !== -1 || href.indexOf('api.whatsapp.com') !== -1) {
+          var waKey = 'wa_' + href;
+          if (window.__lastGaEventTime[waKey] && (now - window.__lastGaEventTime[waKey] < 800)) return;
+          window.__lastGaEventTime[waKey] = now;
+          gtag('event', 'whatsapp_click', { whatsapp_url: href, link_url: href, event_category: 'engagement', event_label: href });
+          gtag('event', 'conversion', { send_to: 'AW-18544594401/yos7CLem-sEdEOGb4IpF', value: 1.0, currency: 'EGP', event_category: 'lead', event_label: 'WhatsApp' });
+        }
+      }, { capture: true });
+    </script>
+    <script id="mnav-js">
+      (function () {
+        function init() {
+          var header = document.querySelector('header.site-header');
+          if (!header) return;
+          var btn = header.querySelector('.nav-toggle');
+          var nav = header.querySelector('.nav-links');
+          if (!btn || !nav) return;
+          function setOpen(open) {
+            header.classList.toggle('nav-open', open);
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+            btn.setAttribute('aria-label', open ? 'إغلاق القائمة' : 'فتح القائمة');
+          }
+          btn.addEventListener('click', function (event) {
+            event.preventDefault();
+            setOpen(!header.classList.contains('nav-open'));
+          });
+          nav.addEventListener('click', function (event) {
+            if (event.target.closest('a')) setOpen(false);
+          });
+          document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape') setOpen(false);
+          });
+          document.addEventListener('click', function (event) {
+            if (header.classList.contains('nav-open') && !header.contains(event.target)) setOpen(false);
+          });
+        }
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', init);
+        } else {
+          init();
+        }
+      })();
+    </script>
+    <title>ونش رفع أثاث في المهندسين: أبراج ومصاعد ضيقة وشوارع مزدحمة</title>
     <meta name="description" content="رفع الأثاث بالونش في المهندسين: الوقوف في جامعة الدول والشوارع الجانبية، المصاعد الصغيرة، البلكونات المقفولة، والأدوار العالية." />
     <meta name="keywords" content="ونش رفع اثاث المهندسين, ونش رفع عفش المهندسين, رفع اثاث بالونش جامعة الدول, ونش رفع اثاث شهاب وسوريا, ونش رفع اثاث وسط المهندسين" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
