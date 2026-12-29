@@ -86,7 +86,7 @@
         --blue-hover: #2563eb;
       }
       * { box-sizing: border-box; }
-      html { scroll-behavior: smooth; background: var(--bg); color: var(--text); font-family: 'Alexandria', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+      html { scroll-behavior: smooth; background: var(--bg); color: var(--text); font-family: 'Alexandria','Alexandria Fallback', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
       body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.85; padding-bottom: 84px; }
       a { color: var(--sky); text-decoration: none; }
       a:hover { text-decoration: underline; }
@@ -203,6 +203,7 @@
         header.site-header.nav-open .nav-links a { padding: 12px 10px; font-size: 15px; border-radius: 10px; }
       }
     </style>
+      <style id="alex-fallback">@font-face{font-family:'Alexandria Fallback';font-style:normal;font-weight:100 900;src:local('Noto Naskh Arabic'),local('NotoNaskhArabic-Regular'),local('Geeza Pro'),local('Segoe UI'),local('Tahoma'),local('Arial');size-adjust:123.346%;ascent-override:78.6405%;descent-override:20.2682%;line-gap-override:0%;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E,U+2010-2011;}@font-face{font-family:'Alexandria Fallback';font-style:normal;font-weight:100 900;src:local('Roboto'),local('Arial'),local('Helvetica Neue'),local('Segoe UI');size-adjust:113.978%;ascent-override:78.6405%;descent-override:20.2682%;line-gap-override:0%;unicode-range:U+0000-00FF,U+0100-024F,U+2000-206F,U+20AC,U+2122;}</style>
   </head>
   <body>
     <div class="topbar">
