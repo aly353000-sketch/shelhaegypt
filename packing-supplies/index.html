@@ -500,6 +500,21 @@
         var waBtn = document.getElementById('cart-wa');
         var areaEl = document.getElementById('cart-area');
         var activeCat = 'all';
+        var STORE_KEY = 'shelha_packing_cart_v1';
+        (function restore() {
+          try {
+            var raw = window.localStorage.getItem(STORE_KEY);
+            if (!raw) return;
+            var saved = JSON.parse(raw);
+            if (saved && saved.cart) {
+              Object.keys(saved.cart).forEach(function (id) {
+                var n = parseInt(saved.cart[id], 10);
+                if (byId[id] && n > 0) cart[id] = n;
+              });
+            }
+            if (saved && typeof saved.area === 'string' && areaEl) areaEl.value = saved.area;
+          } catch (e) {}
+        })();
 
         function applyFilter() {
           var term = (q && q.value || '').trim();
@@ -563,6 +578,9 @@
           msg += '\nيرجى تأكيد التوافر وموعد التوصيل.';
           waBtn.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
           syncCards();
+          try {
+            window.localStorage.setItem(STORE_KEY, JSON.stringify({ cart: cart, area: (areaEl && areaEl.value || '') }));
+          } catch (e) {}
         }
 
         function syncCards() {
