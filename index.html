@@ -486,7 +486,7 @@
   <script id="home-quicknav-js">
     (function () {
       var CSS = `
-#home-quicknav{background:#fffdf7;border-top:1px solid #f3e3bd;border-bottom:1px solid #f3e3bd;padding:10px 0 8px;font-family:'Alexandria','Alexandria Fallback',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+#home-quicknav{position:relative;background:#fffdf7;border-top:1px solid #f3e3bd;border-bottom:1px solid #f3e3bd;padding:10px 0 8px;font-family:'Alexandria','Alexandria Fallback',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
 #home-quicknav .hqn-inner{max-width:1180px;margin:0 auto;display:flex;align-items:stretch;gap:4px;justify-content:center;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;padding:0 10px;scrollbar-width:none}
 #home-quicknav .hqn-inner::-webkit-scrollbar{display:none}
 #home-quicknav .hqn-item{flex:0 0 auto;min-width:104px;min-height:84px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:7px;padding:9px 8px 10px;border-radius:16px;text-decoration:none;color:#0f172a;scroll-snap-align:start;transition:background .18s ease}
@@ -498,6 +498,7 @@
 @media (max-width:767.98px){
   #home-quicknav{padding:8px 0 6px}
   #home-quicknav .hqn-inner{justify-content:flex-start;padding:0 8px;gap:2px}
+  #home-quicknav .hqn-inner{-webkit-mask-image:linear-gradient(to left,#000 0,#000 88%,rgba(0,0,0,.12) 100%);mask-image:linear-gradient(to left,#000 0,#000 88%,rgba(0,0,0,.12) 100%)}
   #home-quicknav .hqn-item{min-width:98px;min-height:86px}
   #home-quicknav .hqn-lbl{font-size:12px}
 }
