@@ -486,54 +486,80 @@
   <script id="home-quicknav-js">
     (function () {
       var CSS = `
-#home-quicknav{position:relative;background:#fffdf7;border-top:1px solid #f3e3bd;border-bottom:1px solid #f3e3bd;padding:10px 0 8px;font-family:'Alexandria','Alexandria Fallback',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
-#home-quicknav .hqn-inner{max-width:1180px;margin:0 auto;display:flex;align-items:stretch;gap:4px;justify-content:center;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;padding:0 10px;scrollbar-width:none}
-#home-quicknav .hqn-inner::-webkit-scrollbar{display:none}
-#home-quicknav .hqn-item{flex:0 0 180px;min-width:180px;min-height:84px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:7px;padding:9px 8px 10px;border-radius:16px;text-decoration:none;color:#0f172a;scroll-snap-align:start;transition:background .18s ease}
-#home-quicknav .hqn-item:hover,#home-quicknav .hqn-item:focus-visible{background:#fff4dc;text-decoration:none}
-#home-quicknav .hqn-item:focus-visible{outline:2px solid #b45309;outline-offset:2px}
-#home-quicknav .hqn-ico{width:46px;height:46px;border-radius:14px;background:#fff4dc;border:1px solid #f0d59a;display:flex;align-items:center;justify-content:center;color:#b45309;flex:0 0 auto}
-#home-quicknav .hqn-ico svg{width:25px;height:25px;display:block}
-#home-quicknav .hqn-lbl{font-size:12.5px;font-weight:800;line-height:1.3;white-space:nowrap;text-align:center;color:#1e293b}
-@media (max-width:767.98px){
-  #home-quicknav{padding:8px 0 6px}
-  #home-quicknav .hqn-inner{justify-content:center;padding:0 6px;gap:2px;-webkit-mask-image:none;mask-image:none}
-  #home-quicknav .hqn-inner{-webkit-mask-image:linear-gradient(to left,#000 0,#000 88%,rgba(0,0,0,.12) 100%);mask-image:linear-gradient(to left,#000 0,#000 88%,rgba(0,0,0,.12) 100%)}
-  #home-quicknav .hqn-item{flex:0 0 72px;min-width:72px;min-height:88px;padding:9px 3px 10px}
-  #home-quicknav .hqn-lbl{font-size:11.5px;white-space:normal;line-height:1.25}
+#home-quicknav{display:block;margin:2px auto 6px;max-width:540px;padding:9px 8px 7px;border-radius:20px;background:linear-gradient(135deg,#fbbf24 0%,#f59e0b 100%);box-shadow:0 12px 26px rgba(180,83,9,.28);font-family:'Alexandria','Alexandria Fallback',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+#home-quicknav .hqn-inner{display:flex;align-items:stretch;justify-content:center;gap:2px}
+#home-quicknav .hqn-item{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:6px;padding:6px 2px 4px;border-radius:14px;text-decoration:none;color:#1c1206;transition:background .18s ease}
+#home-quicknav .hqn-item:hover,#home-quicknav .hqn-item:focus-visible{background:rgba(255,255,255,.25);text-decoration:none}
+#home-quicknav .hqn-item:focus-visible{outline:2px solid #020b18;outline-offset:2px}
+#home-quicknav .hqn-ico{width:40px;height:40px;border-radius:12px;background:#020b18;color:#fbbf24;display:flex;align-items:center;justify-content:center;flex:0 0 auto;box-shadow:0 3px 10px rgba(2,11,24,.28)}
+#home-quicknav .hqn-ico svg{width:22px;height:22px;display:block}
+#home-quicknav .hqn-lbl{font-size:11px;font-weight:900;line-height:1.2;text-align:center;color:#1c1206;white-space:normal}
+@media (max-width:420px){
+  #home-quicknav{padding:8px 5px 6px;border-radius:18px}
+  #home-quicknav .hqn-ico{width:36px;height:36px;border-radius:11px}
+  #home-quicknav .hqn-ico svg{width:20px;height:20px}
+  #home-quicknav .hqn-lbl{font-size:10px;line-height:1.18}
 }
 `;
-      var HTML = `<section id="home-quicknav" aria-label="أقسام الخدمة السريعة">
-    <div class="hqn-inner">
-      <a class="hqn-item" href="/services/hydraulic-winch/"><span class="hqn-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h6"/><path d="M7 20V4h11"/><path d="M15 4v3"/><circle cx="15" cy="10.5" r="3"/><path d="M13 20h4"/></svg></span><span class="hqn-lbl">الأوناش</span></a>
+      var HTML = `<section id="home-quicknav" aria-label="أقسام الخدمة السريعة"><div class="hqn-inner"><a class="hqn-item" href="/services/hydraulic-winch/"><span class="hqn-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h6"/><path d="M7 20V4h11"/><path d="M15 4v3"/><circle cx="15" cy="10.5" r="3"/><path d="M13 20h4"/></svg></span><span class="hqn-lbl">الأوناش</span></a>
       <a class="hqn-item" href="/packing-supplies/"><span class="hqn-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 8.5 12 4l8.5 4.5v7L12 20l-8.5-4.5z"/><path d="M3.5 8.5 12 13l8.5-4.5"/><path d="M12 13v7"/></svg></span><span class="hqn-lbl">كراتين ومستلزمات تغليف</span></a>
       <a class="hqn-item" href="/services/ac-dismantling/"><span class="hqn-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="7.5" rx="2"/><path d="M6.5 9.5h11"/><path d="M8 16.5c0 1.3-.9 1.9-.9 3.2"/><path d="M12 16.5c0 1.3-.9 1.9-.9 3.2"/><path d="M16 16.5c0 1.3-.9 1.9-.9 3.2"/></svg></span><span class="hqn-lbl">التكييفات</span></a>
       <a class="hqn-item" href="/services/furniture-dismantling/"><span class="hqn-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 4.2a3.8 3.8 0 0 0 5.3 5.3l-9.2 9.2a2.2 2.2 0 0 1-3.1-3.1z"/><path d="M13 5.7l5.3 5.3"/></svg></span><span class="hqn-lbl">الفك والتركيب</span></a>
-      <a class="hqn-item" href="/services/furniture-packing/"><span class="hqn-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="6.5" width="17" height="11" rx="2.5"/><circle cx="8" cy="10.5" r="1"/><circle cx="12" cy="10.5" r="1"/><circle cx="16" cy="10.5" r="1"/><circle cx="8" cy="14" r="1"/><circle cx="12" cy="14" r="1"/><circle cx="16" cy="14" r="1"/></svg></span><span class="hqn-lbl">تغليف الأثاث</span></a>
-    </div>
-  </section>`;
+      <a class="hqn-item" href="/services/furniture-packing/"><span class="hqn-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="6.5" width="17" height="11" rx="2.5"/><circle cx="8" cy="10.5" r="1"/><circle cx="12" cy="10.5" r="1"/><circle cx="16" cy="10.5" r="1"/><circle cx="8" cy="14" r="1"/><circle cx="12" cy="14" r="1"/><circle cx="16" cy="14" r="1"/></svg></span><span class="hqn-lbl">تغليف الأثاث</span></a></div></section>`;
       if (!document.getElementById('home-quicknav-style')) {
         var st = document.createElement('style');
         st.id = 'home-quicknav-style';
         st.textContent = CSS;
         document.head.appendChild(st);
       }
+      function hero() { return document.getElementById('hero'); }
+      function findBadge() {
+        var h = hero(); if (!h) return null;
+        var all = h.querySelectorAll('div,span,p');
+        for (var i = 0; i < all.length; i++) {
+          var el = all[i];
+          var txt = (el.textContent || '').replace(/\s+/g, ' ').trim();
+          if (el.children.length <= 2 && txt.indexOf('معاينة مسبقة') !== -1 &&
+              String(el.className || '').indexOf('rounded-full') !== -1) return el;
+        }
+        return null;
+      }
+      function dropTips() {
+        var h = hero(); if (!h) return false;
+        var btns = h.querySelectorAll('button');
+        for (var i = 0; i < btns.length; i++) {
+          if ((btns[i].textContent || '').indexOf('نصائح') !== -1) {
+            var wrap = btns[i].parentElement;
+            if (wrap && wrap !== h && wrap.children.length === 1) wrap.parentNode.removeChild(wrap);
+            else btns[i].parentNode.removeChild(btns[i]);
+            return true;
+          }
+        }
+        return false;
+      }
       function mount() {
-        if (document.getElementById('home-quicknav')) return true;
-        var hero = document.getElementById('hero');
-        if (!hero || !hero.parentNode) return false;
-        var holder = document.createElement('div');
-        holder.innerHTML = HTML;
-        var node = holder.firstElementChild;
+        var h = hero(); if (!h) return false;
+        var node = document.getElementById('home-quicknav');
+        if (!node) {
+          var holder = document.createElement('div');
+          holder.innerHTML = HTML;
+          node = holder.firstElementChild;
+        }
         if (!node) return false;
-        hero.parentNode.insertBefore(node, hero.nextSibling);
+        var badge = findBadge();
+        if (badge) {
+          if (node !== badge) { badge.parentNode.replaceChild(node, badge); }
+        } else if (!h.contains(node)) {
+          var col = h.querySelector('.max-w-2xl') || h;
+          col.insertBefore(node, col.firstChild);
+        }
+        dropTips();
         return true;
       }
-      if (!mount()) {
-        var mo = new MutationObserver(function () { if (mount()) mo.disconnect(); });
-        mo.observe(document.documentElement, { childList: true, subtree: true });
-        setTimeout(function () { mount(); mo.disconnect(); }, 4000);
-      }
+      mount();
+      var mo = new MutationObserver(function () { mount(); });
+      mo.observe(document.documentElement, { childList: true, subtree: true });
+      setTimeout(function () { mount(); }, 1500);
     })();
   </script>
 </body>
